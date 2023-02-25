@@ -6,7 +6,7 @@
 
 | Name | Description |
 | ---- | ----------- |
-| Match Activator Name | The activator name must match this target name in order to pass the filter. |
+| Match Activator Name | The activator name must match this [target name](Target) in order to pass the filter. |
 
 ### Inputs
 
