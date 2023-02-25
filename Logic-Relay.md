@@ -1,6 +1,6 @@
 | Description | Icon |
 | --- | --- |
-| A reactive logic component that passes through an invoked input. The relay makes it easy to invoke multiple targets with a single input. This is very helpful for organization. | <p align="center"><img src="https://github.com/Henry00IS/ReactiveLogic/raw/main/Textures/ReactiveLogicRelay.png" width="128" /></p> |
+| A reactive logic component that passes through an invoked input. The relay makes it easy to invoke multiple [targets](Target) with a single input. This is very helpful for organization. | <p align="center"><img src="https://github.com/Henry00IS/ReactiveLogic/raw/main/Textures/ReactiveLogicRelay.png" width="128" /></p> |
 
 ### Parameters
 
