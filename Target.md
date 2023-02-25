@@ -11,4 +11,5 @@ If multiple game objects share the same name they will all be targeted.
 When there are game objects that only partially match you can use wildcards. For example "*Flag" where both "Red Flag" and "Blue Flag" get targeted.
 
 The character `?` is a wildcard for one character.
+
 The character `*` is a wildcard for zero or more characters.
