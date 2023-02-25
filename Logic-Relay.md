@@ -2,19 +2,19 @@
 | --- | --- |
 | A reactive logic component that passes through an invoked input. The relay makes it easy to invoke multiple targets with a single input. This is very helpful for organization. | <p align="center"><img src="https://github.com/Henry00IS/ReactiveLogic/raw/main/Textures/ReactiveLogicRelay.png" width="128" /></p> |
 
-## Parameters
+### Parameters
 
 | Name | Description |
 | ---- | ----------- |
 | None | None        |
 
-## Inputs
+### Inputs
 
 | Name | Description | Parameter |
 | ---- | ----------- | --------- |
 | Invoke | Invokes the relay passing through the input. | `parameter (string)` The parameter to be passed to the output. |
 
-## Outputs
+### Outputs
 
 | Name | Description | Parameter |
 | ---- | ----------- | --------- |
