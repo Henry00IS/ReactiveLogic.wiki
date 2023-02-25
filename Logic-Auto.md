@@ -1,6 +1,6 @@
-| | |
+| Description | Icon |
 | --- | --- |
-| **Logic Auto** <br/> A reactive logic component that can invoke an input on scene start. | <p align="center"><img src="https://github.com/Henry00IS/ReactiveLogic/raw/main/Textures/ReactiveLogicAuto.png" width="128" /></p> |
+| A reactive logic component that can invoke an input on scene start. | <p align="center"><img src="https://github.com/Henry00IS/ReactiveLogic/raw/main/Textures/ReactiveLogicAuto.png" width="128" /></p> |
 
 ## Parameters
 
