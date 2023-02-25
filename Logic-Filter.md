@@ -1,6 +1,6 @@
 | Description | Icon |
 | --- | --- |
-| A reactive logic component that passes through an invoked input if the activator passes a filter. | <p align="center"><img src="https://github.com/Henry00IS/ReactiveLogic/raw/main/Textures/ReactiveLogicFilter.png" width="128" /></p> |
+| A reactive logic component that passes through an invoked input if the [activator](Activator) passes a filter. | <p align="center"><img src="https://github.com/Henry00IS/ReactiveLogic/raw/main/Textures/ReactiveLogicFilter.png" width="128" /></p> |
 
 ### Parameters
 
