@@ -19,3 +19,7 @@
 | Name | Description | Parameter |
 | ---- | ----------- | --------- |
 | Invoked | Invoked when the relay is invoked. | `parameter (string)` The parameter to be passed to the input. |
+
+### Remarks
+
+The output passes through the input parameter when not overridden.
