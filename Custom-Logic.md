@@ -1,4 +1,4 @@
-### IReactive Interface
+# IReactive Interface
 
 You can make any existing `MonoBehaviour` in your project reactive by implementing the `IReactive` interface:
 
@@ -9,7 +9,7 @@ public class Button : MonoBehaviour, IReactive
 }
 ```
 
-### IReactive Implementation
+## IReactive Implementation
 
 The `IReactive` interface and system require a common implementation, you should copy this into your class:
 
@@ -33,7 +33,7 @@ private static ReactiveMetadata _reactiveMeta = new ReactiveMetadata();
 
 Only the last line should be modified to provide [metadata](#ireactive-metadata).
 
-### IReactive Metadata
+## IReactive Metadata
 
 This contains a list of inputs, outputs, parameters and descriptions among other things.
 
@@ -60,7 +60,7 @@ new MetaInterface(MetaInterfaceType.Input, "Message", "Logs a message to the Uni
                   "message", MetaParameterType.String, "The message to be logged in the console.")
 ```
 
-### Handling Inputs
+## Handling Inputs
 
 The `IReactive` interface requires a function to be implemented that handles inputs:
 
@@ -80,7 +80,7 @@ public void OnReactiveInput(ReactiveInput input)
 
 Here you can write custom logic for the input name that was invoked. The `input` class contains useful details such as the [activator](Activator), [caller](Caller) and parameter passed to the input.
 
-### Handling Outputs
+## Handling Outputs
 
 The `IReactive` interface provides extension methods on your current `MonoBehaviour`. You can find them by prefixing the call with `this`.
 
@@ -97,3 +97,27 @@ this.OnReactiveOutput(input.activator, "Pressed", parameter);
 ```
 
 Where `parameter` is an `object` that can be of various parameter types.
+
+If the level designer writes a custom parameter in an output, that custom parameter takes priority over the parameter provided here. It can be considered a default value used when the level designer leaves the parameter field blank.
+
+## Creating a chain of events
+
+By invoking an output upon receiving an input, you create a chain of events:
+
+```CSharp
+public void OnReactiveInput(ReactiveInput input)
+{
+    switch (input.name)
+    {
+        case "Use":
+            this.OnReactiveOutput(input.activator, "Pressed");
+            break;
+    }
+}
+```
+
+In this case, invoking "Use" on the button causes an output "Pressed". An output handler for "Pressed" may then turn on a light by invoking an input "Enable" on the light. The light starts burning and breaks after 10 seconds causing a "Broken" output. An output handler for "Broken" may then play a sound by invoking an input on a sound component and so on.
+
+## Execution Delay
+
+It is important to note that the invocation of inputs and outputs are not immediate. They will require at least one `FixedUpdate`-step in the game engine and may be delayed further (possibly several seconds if not minutes) by the user.
