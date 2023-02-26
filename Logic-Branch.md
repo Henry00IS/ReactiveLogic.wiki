@@ -22,9 +22,9 @@
 
 | Name | Description | Parameter |
 | ---- | ----------- | --------- |
-| True | Invoked by the test when the boolean value is true. | None |
-| False | Invoked by the test when the boolean value is false. | None |
+| True | Invoked by the test when the boolean value is true. | `parameter (string)` The parameter to be passed to the input. |
+| False | Invoked by the test when the boolean value is false. | `parameter (string)` The parameter to be passed to the input. |
 
 ### Remarks
 
-The outputs pass through the input parameter.
+The outputs pass through the input parameter when not overridden.
