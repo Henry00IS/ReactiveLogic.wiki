@@ -31,3 +31,7 @@ public class PlayerUse : MonoBehaviour, IReactive
 ```
 
 We manually call `ReactiveLogicManager.Instance.ScheduleInput` because we have a specific `IReactive` instance that should receive the "Use" input (and not outputs on this component).
+
+By adding colliders to these buttons it's now possible to press the `E`-Key and invoke the "Use" input which presses them:
+
+![Showcasing Dynamic Lighting and Reactive Logic by switching some light sources](https://raw.githubusercontent.com/wiki/Henry00IS/ReactiveLogic/images/DynamicLightingAndReactiveLogic.gif)
