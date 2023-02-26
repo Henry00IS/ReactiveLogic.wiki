@@ -20,3 +20,7 @@
 | ---- | ----------- | --------- |
 | Passed | Invoked when the activator passed the filter. | `parameter (string)` The parameter to be passed to the input. |
 | Rejected | Invoked when the activator got rejected by the filter. | `parameter (string)` The parameter to be passed to the input. |
+
+### Remarks
+
+The outputs pass through the input parameter when not overridden.
