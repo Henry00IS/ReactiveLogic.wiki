@@ -79,3 +79,21 @@ public void OnReactiveInput(ReactiveInput input)
 ```
 
 Here you can write custom logic for the input name that was invoked. The `input` class contains useful details such as the [activator](Activator), [caller](Caller) and parameter passed to the input.
+
+### Handling Outputs
+
+The `IReactive` interface provides extension methods on your current `MonoBehaviour`. You can find them by prefixing the call with `this`.
+
+```CSharp
+this.OnReactiveOutput(input.activator, "Pressed");
+```
+
+This invokes all user-configured output handlers on this component matching the specified output name, "Pressed" in this case.
+
+If you wish to pass along a parameter you can do so with this variant of the function:
+
+```CSharp
+this.OnReactiveOutput(input.activator, "Pressed", parameter);
+```
+
+Where `parameter` is an `object` that can be of various parameter types.
