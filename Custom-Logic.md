@@ -121,3 +121,53 @@ In this case, invoking "Use" on the button causes an output "Pressed". An output
 ## Execution Delay
 
 It is important to note that the invocation of inputs and outputs are not immediate. They will require at least one `FixedUpdate`-step in the game engine and may be delayed further (possibly several seconds if not minutes) by the user.
+
+## Example Class
+
+Our example button class could look something like this in practice:
+
+```CSharp
+public class Button : MonoBehaviour, IReactive
+{
+    [Required IReactive Implementation] // the closed region.
+
+    private static ReactiveMetadata _reactiveMeta = new ReactiveMetadata(
+        new MetaInterface(MetaInterfaceType.Input, "Use", "When a player presses the button."),
+        new MetaInterface(MetaInterfaceType.Output, "Pressed", "Invoked when the button has been pressed."),
+        new MetaInterface(MetaInterfaceType.Output, "Reset", "Invoked when the button is reset after being pressed.")
+    );
+    
+    private bool busy = false;
+
+    public void OnReactiveInput(ReactiveInput input)
+    {
+        if (busy) return;
+
+        if (input.name == "Use")
+        {
+            StartCoroutine(CoPressed(input.activator));
+        }
+    }
+    
+    private IEnumerator CoPressed(GameObject activator)
+    {
+        busy = true;
+        
+        // animation button getting pressed.
+        yield return new WaitForSeconds(0.1f);
+        
+        this.OnReactiveOutput(activator, "Pressed");
+        
+        // animation button getting released.
+        yield return new WaitForSeconds(0.1f);
+        
+        this.OnReactiveOutput(activator, "Reset");
+        
+        busy = false;
+    }
+}
+```
+
+It's then easy to add outputs for "Pressed" and invoke things in your scene:
+
+![Showcasing Dynamic Lighting and Reactive Logic by switching some light sources](https://raw.githubusercontent.com/wiki/Henry00IS/ReactiveLogic/images/DynamicLightingAndReactiveLogic.gif)
