@@ -171,3 +171,5 @@ public class Button : MonoBehaviour, IReactive
 It's then easy to add outputs for "Pressed" and invoke things in your scene:
 
 ![Showcasing Dynamic Lighting and Reactive Logic by switching some light sources](https://raw.githubusercontent.com/wiki/Henry00IS/ReactiveLogic/images/DynamicLightingAndReactiveLogic.gif)
+
+For an example on how to use a keyboard key to invoke the "Use" input see [Use Key](Use-Key).
