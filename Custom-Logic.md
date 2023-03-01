@@ -26,12 +26,12 @@ public List<ReactiveOutput> reactiveOutputs => _reactiveOutputs;
 
 public ReactiveMetadata reactiveMetadata => _reactiveMeta;
 
-public void OnEnable()
+private void OnEnable()
 {
     this.OnReactiveEnable();
 }
 
-public void OnDisable()
+private void OnDisable()
 {
     this.OnReactiveDisable();
 }
