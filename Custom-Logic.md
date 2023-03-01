@@ -26,6 +26,16 @@ public List<ReactiveOutput> reactiveOutputs => _reactiveOutputs;
 
 public ReactiveMetadata reactiveMetadata => _reactiveMeta;
 
+public void OnEnable()
+{
+    this.OnReactiveEnable();
+}
+
+public void OnDisable()
+{
+    this.OnReactiveDisable();
+}
+
 #endregion Required IReactive Implementation
 
 private static ReactiveMetadata _reactiveMeta = new ReactiveMetadata();
