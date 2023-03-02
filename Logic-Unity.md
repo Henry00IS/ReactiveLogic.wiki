@@ -12,7 +12,7 @@
 
 | Name | Description | Parameter |
 | ---- | ----------- | --------- |
-| Invoke | Invokes the Unity event. | `parameter (string)` The parameter to be passed to the Unity event. |
+| Invoke | Invokes the Unity event. | `parameter (...)` The parameter to be passed to the Unity event. |
 
 ### Outputs
 
