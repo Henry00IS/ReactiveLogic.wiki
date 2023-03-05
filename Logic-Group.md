@@ -23,3 +23,7 @@
 ### Remarks
 
 This component is special and well suited for prefabs. The logic inside the group cannot be targeted by name from outside sources, and vice versa, the logic inside the group cannot be targeted by name from outside sources. Anything parented below the group forms a closed system.
+
+#### Group Outputs
+
+The reactive logic components inside of the group can [target](Target) the keyword `!group` and invoke a [user input](User-Inputs) on the group. This allows for communication with other logic in the scene.
