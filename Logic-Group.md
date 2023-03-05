@@ -26,4 +26,4 @@ This component is special and well suited for prefabs. The logic inside the grou
 
 #### Group Outputs
 
-The reactive logic components inside of the group can [target](Target) the keyword `!group` and invoke a [user input](User-Inputs) on the group. This allows for communication with other logic in the scene.
+The reactive logic components inside of the group can target the [keyword](Target#target-by-keyword) `!group` and invoke a [user input](User-Inputs) on the group. This allows for communication with other logic in the scene.
