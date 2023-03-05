@@ -6,4 +6,4 @@ This bypasses the `IReactive.OnReactiveInput()` method completely and is intende
 
 ### Examples
 
-The [Logic Group](Logic-Group) component takes advantage of user inputs. The reactive logic components inside of the group can target the keyword `!group` and invoke a user input on the group. This allows for communication with other logic in the scene.
+The [Logic Group](Logic-Group) component takes advantage of user inputs. The reactive logic components inside of the group can target the [keyword](Target#target-by-keyword) `!group` and invoke a user input on the group. This allows for communication with other logic in the scene.
