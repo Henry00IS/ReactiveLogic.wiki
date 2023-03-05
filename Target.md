@@ -17,3 +17,13 @@ When there are game objects that only partially match you can use wildcards.
 The character `?` is a wildcard for one character.
 
 The character `*` is a wildcard for zero or more characters.
+
+### Target by Keyword
+
+For example: `!self`.
+
+During a chain of events there are several keywords that can be targeted.
+
+The keyword `!self` targets the current reactive logic component.
+
+The keyword `!group` targets the [logic group](Logic-Group) the current reactive logic component is in.
