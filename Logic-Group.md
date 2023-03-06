@@ -24,6 +24,10 @@
 
 This component is special and well suited for prefabs. The logic inside the group cannot be targeted by name from outside sources, and vice versa, the logic inside the group cannot be targeted by name from outside sources. Anything parented below the group forms a closed system.
 
+#### Group Inputs
+
+The reactive logic components inside of the group can set up output handlers prefixed with `Group`. For example `GroupStart`. Other logic in the scene can now invoke `Start` on the group, which causes `GroupStart` to be invoked on all child logic (except for groups inside of the group).
+
 #### Group Outputs
 
-The reactive logic components inside of the group can target the [keyword](Target#target-by-keyword) `!group` and invoke a [user input](User-Inputs) on the group. This allows for communication with other logic in the scene.
+The reactive logic components inside of the group can target the [keyword](Target#target-by-keyword) `!group` and invoke an input on the group prefixed with `Group`. For example `GroupDone`. This allows for communication with other logic in the scene that can set up an output handler `Done` on the group.
