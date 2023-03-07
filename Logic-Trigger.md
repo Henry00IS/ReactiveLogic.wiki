@@ -20,3 +20,9 @@
 | ---- | ----------- | --------- |
 | Enter | Invoked when a collider starts touching the trigger. | None |
 | Exit | Invoked when a collider stops touching the trigger. | None |
+| Occupied | Invoked when the trigger becomes occupied by colliders touching the trigger. | None |
+| Empty | Invoked when all colliders stop touching the trigger. | None |
+
+### Remarks
+
+The [activator](Activator) is the collider that touched the trigger.
