@@ -24,3 +24,5 @@
 ### Remarks
 
 The outputs pass through the input parameter when not overridden.
+
+This can for example be used to invoke `AddInvoke` on a [Logic Counter](Logic-Counter) where the caller parameter is passed through as `-1` or `1`. If you then use a [Logic Trigger](Logic-Trigger) and invoke `Filter` with a parameter of `1` when a collider enters the trigger and invoke `Filter` with a parameter of `-1` when a collider exits the trigger, you can count the amount of colliders currently inside of the trigger that passed the filter. This technique prevents having to build several duplicate filters just to invoke different inputs (in this example, duplicating the filter to call `SubtractInvoke` on the counter, instead of using the caller parameter with `AddInvoke` and a negative value).
