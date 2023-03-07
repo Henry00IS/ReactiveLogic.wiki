@@ -2,9 +2,9 @@
 | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicAuto.png" width="32" />    | [Logic Auto](Logic-Auto)       | [Activator](Activator)     | [Custom Logic](Custom-Logic) |
 | <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicBranch.png" width="32" />  | [Logic Branch](Logic-Branch)   | [Caller](Caller)           | [Use Key](Use-Key) |
-| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicFilter.png" width="32" />  | [Logic Filter](Logic-Filter)   | [Target](Target)           | |
-| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicGroup.png" width="32" />   | [Logic Group](Logic-Group)     | [User Inputs](User-Inputs) | |
-| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicLog.png" width="32" />     | [Logic Log](Logic-Log)         |                            | |
+| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicFilter.png" width="32" />  | [Logic Filter](Logic-Filter)   | [Delay](Delay)             | |
+| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicGroup.png" width="32" />   | [Logic Group](Logic-Group)     | [Target](Target)           | |
+| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicLog.png" width="32" />     | [Logic Log](Logic-Log)         | [User Inputs](User-Inputs) | |
 | <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicRelay.png" width="32" />   | [Logic Relay](Logic-Relay)     |                            | |
 | <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicTrigger.png" width="32" /> | [Logic Trigger](Logic-Trigger) |                            | |
 | <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicUnity.png" width="32" />   | [Logic Unity](Logic-Unity)     |                            | |
