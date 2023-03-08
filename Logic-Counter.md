@@ -40,3 +40,5 @@ Invoke | Invokes the output with the current value of the counter. |
 | Invoked | Invoked when an operation on the current value of the counter finished. | `parameter (float)` The current value of the counter. |
 | ReachedMin | Invoked when clamping is active and the counter reached the minimum value. | `parameter (float)` The current value of the counter (always the minimum value). |
 | ReachedMax | Invoked when clamping is active and the counter reached the maximum value. | `parameter (float)` The current value of the counter (always the maximum value). |
+| ChangedFromMin | Invoked when clamping is active and the counter changed from the minimum value. | `parameter (float)` The current value of the counter. |
+| ChangedFromMax | Invoked when clamping is active and the counter changed from the maximum value. | `parameter (float)` The current value of the counter. |
