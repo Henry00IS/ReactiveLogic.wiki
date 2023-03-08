@@ -38,3 +38,5 @@ Invoke | Invokes the output with the current value of the counter. |
 | Name | Description | Parameter |
 | ---- | ----------- | --------- |
 | Invoked | Invoked when an operation on the current value of the counter finished. | `parameter (float)` The current value of the counter. |
+| ReachedMin | Invoked when clamping is active and the counter reached the minimum value. | `parameter (float)` The current value of the counter (always the minimum value). |
+| ReachedMax | Invoked when clamping is active and the counter reached the maximum value. | `parameter (float)` The current value of the counter (always the maximum value). |
