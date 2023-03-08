@@ -9,7 +9,7 @@
 | Initial Value | The initial value of the counter. |
 | Clamp Min | This is the minimum value of the counter. It cannot go below this value. If both Clamp Min and Clamp Max are set to zero, no clamping will occur. |
 | Clamp Max | This is the maximum value of the counter. It cannot go above this value. If both Clamp Min and Clamp Max are set to zero, no clamping will occur. |
-| Frozen | Whether the counter value is frozen so that it cannot be changed by mathematical inputs. |
+| Frozen | Whether the counter value is frozen so that it cannot be changed by inputs. |
 
 ### Inputs
 
@@ -29,8 +29,8 @@
 | SetMinInvoke | Sets the minimum value of the counter to the float parameter and invokes the output with the result. |`amount (float)` The minimum number the counter can be set to. If both min and max are set to zero, no clamping will occur. |
 | SetMax | Sets the maximum value of the counter to the float parameter without invoking the output. | `amount (float)` The maximum number the counter can be set to. If both min and max are set to zero, no clamping will occur. |
 | SetMaxInvoke | Sets the maximum value of the counter to the float parameter and invokes the output with the result. | `amount (float)` The maximum number the counter can be set to. If both min and max are set to zero, no clamping will occur. |
-| Freeze | Freezes the counter value so that it cannot be changed by mathematical inputs. This makes the counter read-only, which is very useful for the SetMin and SetMax operations, which would otherwise always forcibly clamp the value before you could set the other field. | None |
-| Unfreeze | Unfreezes the counter value so that it can be changed by mathematical inputs. | None |
+| Freeze | Freezes the counter value so that it cannot be changed by inputs. This makes the counter read-only, which is very useful for the SetMin and SetMax operations, which would otherwise always forcibly clamp the value before you could set the other field. | None |
+| Unfreeze | Unfreezes the counter value so that it can be changed by inputs. | None |
 Invoke | Invokes the output with the current value of the counter. |
 
 ### Outputs
