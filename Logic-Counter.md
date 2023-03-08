@@ -6,7 +6,9 @@
 
 | Name | Description |
 | ---- | ----------- |
-| Current Value | The initial and current value of the counter. |
+| Initial Value | The initial value of the counter. |
+| Clamp Min | This is the minimum value of the counter. It cannot go below this value. If both Clamp Min and Clamp Max are set to zero, no clamping will occur. |
+| Clamp Max | This is the maximum value of the counter. It cannot go above this value. If both Clamp Min and Clamp Max are set to zero, no clamping will occur. |
 
 ### Inputs
 
