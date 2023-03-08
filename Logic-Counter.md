@@ -9,6 +9,7 @@
 | Initial Value | The initial value of the counter. |
 | Clamp Min | This is the minimum value of the counter. It cannot go below this value. If both Clamp Min and Clamp Max are set to zero, no clamping will occur. |
 | Clamp Max | This is the maximum value of the counter. It cannot go above this value. If both Clamp Min and Clamp Max are set to zero, no clamping will occur. |
+| Frozen | Whether the counter value is frozen so that it cannot be changed by mathematical inputs. |
 
 ### Inputs
 
