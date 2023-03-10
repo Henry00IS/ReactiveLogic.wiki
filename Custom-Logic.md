@@ -84,7 +84,7 @@ Here you can write custom logic for the input name that was invoked. The `input`
 The `IReactive` interface provides extension methods on your current `MonoBehaviour`. You can find them by prefixing the call with `this`.
 
 ```CSharp
-this.OnReactiveOutput(input.activator, "Pressed");
+this.OnReactiveOutput(input, "Pressed");
 ```
 
 This invokes all user-configured output handlers on this component matching the specified output name, "Pressed" in this case.
@@ -92,7 +92,7 @@ This invokes all user-configured output handlers on this component matching the 
 If you wish to pass along a parameter you can do so with this variant of the function:
 
 ```CSharp
-this.OnReactiveOutput(input.activator, "Pressed", parameter);
+this.OnReactiveOutput(input, "Pressed", parameter);
 ```
 
 Where `parameter` is an `object` that can be of various parameter types.
@@ -109,7 +109,7 @@ public void OnReactiveInput(ReactiveInput input)
     switch (input.name)
     {
         case "Use":
-            this.OnReactiveOutput(input.activator, "Pressed");
+            this.OnReactiveOutput(input, "Pressed");
             break;
     }
 }
@@ -144,23 +144,23 @@ public class Button : MonoBehaviour, IReactive
 
         if (input.name == "Use")
         {
-            StartCoroutine(CoPressed(input.activator));
+            StartCoroutine(CoPressed(input));
         }
     }
     
-    private IEnumerator CoPressed(GameObject activator)
+    private IEnumerator CoPressed(ReactiveInput input)
     {
         busy = true;
         
         // animation button getting pressed.
         yield return new WaitForSeconds(0.1f);
         
-        this.OnReactiveOutput(activator, "Pressed");
+        this.OnReactiveOutput(input, "Pressed");
         
         // animation button getting released.
         yield return new WaitForSeconds(0.1f);
         
-        this.OnReactiveOutput(activator, "Reset");
+        this.OnReactiveOutput(input, "Reset");
         
         busy = false;
     }
