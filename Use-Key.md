@@ -18,7 +18,7 @@ public class PlayerUse : MonoBehaviour, IReactive
                 var reactive = hit.collider.gameObject.GetComponent<IReactive>();
                 if (reactive != null)
                 {
-                    ReactiveLogicManager.Instance.ScheduleInput(gameObject, this, reactive, "Use", 0.0f, "");
+                    ReactiveLogicManager.Instance.ScheduleInput(new ReactiveObject(gameObject), this, reactive, "Use", 0.0f, "");
                 }
             }
         }
