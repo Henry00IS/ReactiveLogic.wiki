@@ -27,3 +27,5 @@
 ### Remarks
 
 The [Activator](Activator) is always the logic timer itself. The only exception is invoking the `Elapse` input.
+
+All logic updates are done during Unity's FixedUpdate, so the timer cannot run any faster. The default is 50Hz (50 times per second).
