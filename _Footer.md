@@ -2,9 +2,10 @@
 | --- | --- | --- | --- |
 | <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicAuto.png" width="32" />    | [Logic Auto](Logic-Auto)       | [Activator](Activator)     | [Custom Logic](Custom-Logic)         |
 | <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicBranch.png" width="32" />  | [Logic Branch](Logic-Branch)   | [Caller](Caller)           | [Custom Inspector](Custom-Inspector) |
-| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicCompare.png" width="32" /> | [Logic Compare](Logic-Compare) | [Delay](Delay)             | [Use Key](Use-Key)                   |
-| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicCounter.png" width="32" /> | [Logic Counter](Logic-Counter) | [Target](Target)           |                                      |
-| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicDestroy.png" width="32" /> | [Logic Destroy](Logic-Destroy) | [User Inputs](User-Inputs) |                                      |
+| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicCase.png" width="32" />    | [Logic Case](Logic-Case)       | [Delay](Delay)             | [Use Key](Use-Key)                   |
+| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicCompare.png" width="32" /> | [Logic Compare](Logic-Compare) | [Target](Target)           |                                      |
+| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicCounter.png" width="32" /> | [Logic Counter](Logic-Counter) | [User Inputs](User-Inputs) |                                      |
+| <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicDestroy.png" width="32" /> | [Logic Destroy](Logic-Destroy) |                            |                                      |
 | <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicFilter.png" width="32" />  | [Logic Filter](Logic-Filter)   |                            |                                      |
 | <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicGroup.png" width="32" />   | [Logic Group](Logic-Group)     |                            |                                      |
 | <img src="https://raw.githubusercontent.com/Henry00IS/ReactiveLogic/main/Textures/ReactiveLogicLog.png" width="32" />     | [Logic Log](Logic-Log)         |                            |                                      |
