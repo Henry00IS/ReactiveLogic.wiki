@@ -14,6 +14,8 @@
 | ---- | ----------- | --------- |
 | Invoke | Invokes a case output matching the string parameter. | `parameter (string)` The parameter value to match against the case values. |
 | Random | Invokes a random case output (even with no configured cases this never invokes Default). | `parameter (string)` The parameter to be passed to the output. |
+| RandomExclusive | Invokes a random case output excluding the last random case output (even with no configured cases this never invokes Default). This prevents the same case from getting invoked twice in a row (unless there is only one configured case). | `parameter (string)` The parameter to be passed to the output. |
+| RandomShuffle | Invokes a random case output as a shuffled deck of cards, so that each case must occur in random order before it resets and shuffles another deck of cards (even with no configured cases this never invokes Default). | `parameter (string)` The parameter to be passed to the output. |
 
 ### Outputs
 
