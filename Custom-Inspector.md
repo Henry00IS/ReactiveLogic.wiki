@@ -1,4 +1,4 @@
-When creating a custom editor for the Unity inspector, you can add the following lines of code to add the `Reactive Logic Settings` section:
+When your `MonoBehaviour` uses a custom editor for the Unity inspector, you can add the following lines of code to restore the `Reactive Logic Settings` section:
 
 ```csharp
 [CustomEditor(typeof(MyLogic))]
