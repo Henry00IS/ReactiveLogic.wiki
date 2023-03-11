@@ -12,14 +12,14 @@
 
 | Name | Description | Parameter |
 | ---- | ----------- | --------- |
-| Invoke | Invokes a case output matching the string parameter. | `parameter (string)` The parameter value that determines the case output. |
+| Invoke | Invokes a case output matching the string parameter. | `parameter (string)` The parameter value to match against the case values. |
 
 ### Outputs
 
 | Name | Description | Parameter |
 | ---- | ----------- | --------- |
-| Case[Name] | Invoked when the input parameter matched a certain case. | `parameter (string)` The parameter to be passed to the input. |
-| Default | Invoked when no case output matched the input parameter. | `parameter (string)` The parameter to be passed to the input. |
+| Case[Name] | Invoked when the input parameter matched a certain case. | `parameter (string)` The parameter that was passed to the input. |
+| Default | Invoked when no case output matched the input parameter. | `parameter (string)` The parameter that was passed to the input. |
 
 ### Remarks
 
