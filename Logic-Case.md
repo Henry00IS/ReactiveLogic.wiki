@@ -26,4 +26,4 @@
 
 ### Remarks
 
-The outputs pass through the input parameter when not overridden.
+The parameter matching is done as a string, so if you specify one of the cases to be `1.50`, it won't match a float `1.5` because that is not literally the string `1.50`.
