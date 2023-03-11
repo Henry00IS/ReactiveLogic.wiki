@@ -6,13 +6,14 @@
 
 | Name | Description |
 | ---- | ----------- |
-| Cases | The list of cases each with Value to be matched and the Name of the output. The Name will be invoked as Case[Name] when the input parameter matches the Value. |
+| Cases | The list of cases each with Value to be matched and the Name of the output.<br/>The Name will be invoked as Case[Name] when the input parameter matches the Value. |
 
 ### Inputs
 
 | Name | Description | Parameter |
 | ---- | ----------- | --------- |
 | Invoke | Invokes a case output matching the string parameter. | `parameter (string)` The parameter value to match against the case values. |
+| Random | Invokes a random case output (even with no configured cases this never invokes Default). | `parameter (string)` The parameter to be passed to the output. |
 
 ### Outputs
 
