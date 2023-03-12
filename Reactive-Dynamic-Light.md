@@ -1,3 +1,5 @@
+Requires the [Dynamic Lighting](https://github.com/Henry00IS/DynamicLighting) package to be installed.
+
 | Description | Icon |
 | --- | --- |
 | A reactive logic component that controls a dynamic light source. | None |
@@ -25,7 +27,5 @@
 | None | None        | None      |
 
 ### Remarks
-
-Requires the [Dynamic Lighting](https://github.com/Henry00IS/DynamicLighting) package to be installed.
 
 It remembers the light intensity as it was upon scene start and fades in or out to that intensity accordingly. Uncheck the `Light Start Enabled` parameter to have zero intensity upon scene start.
