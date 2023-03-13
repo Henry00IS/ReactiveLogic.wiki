@@ -6,6 +6,7 @@
 
 | Name | Description |
 | ---- | ----------- |
+| Start Opened | Whether the linear motion is already fully open upon scene start. |
 | Target 1 | The target point that the movement begins at. |
 | Target 2 | The target point that the movement ends at. |
 | Time | The time in seconds the full linear motion takes. |
