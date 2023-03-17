@@ -25,3 +25,15 @@
 | Name | Description | Parameter |
 | ---- | ----------- | --------- |
 | None | None        | None      |
+
+### Unity Animator Tips
+
+#### Root Motion
+
+Animations set things to a specific value. For example, a motion animation might start position.x at 0 and move it to 1 over the course of the animation, but then when the animation loops it will set it back to 0 and teleport back to the start.
+
+`Apply Root Motion` changes any motion that would normally be applied to the root object to be additive instead. So if your position.x is at 4 and you play this animation, it will add the motion so that it goes to 5, then 6, then 7 and not jump back to the start value when it loops.
+
+#### Local Space
+
+Animation positions are in world space. Simply place the animated object inside an empty parent. The animation will then be positioned in the parent's coordinate space, and you can move the parent to reposition the visible object.
