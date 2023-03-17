@@ -37,3 +37,5 @@
 On Awake this component checks for a Rigidbody on the same game object. If found then FixedUpdate will be used with `Rigidbody.MovePosition()` for better physics engine interaction.
 
 If you want to combine several of these components so that they all move relative to each other with rigid bodies, make sure that you only parent the target points and not the object itself, otherwise the interpolation will break and the rigid body will not move (or stutter and jump).
+
+For a more powerful system have a look at [Logic Animator](Logic-Animator).
